@@ -1,0 +1,2604 @@
+/* 해시태그 데이터 — 이 파일만 고치면 페이지가 갱신됩니다. updated 날짜도 함께 바꾸세요. */
+window.HASHTAG_DATA = {
+ "updated": "2026-11-20",
+ "version": "public-1",
+ "langs": [
+  [
+   "mix_je",
+   "KO·EN·JA 혼합"
+  ]
+ ],
+ "cats": [
+  [
+   "skincare",
+   "스킨케어"
+  ],
+  [
+   "base",
+   "베이스"
+  ],
+  [
+   "eye",
+   "아이메이크업"
+  ],
+  [
+   "lip",
+   "립메이크업"
+  ],
+  [
+   "blush",
+   "블러셔"
+  ],
+  [
+   "info",
+   "정보공유"
+  ],
+  [
+   "grwm",
+   "GRWM·데일리"
+  ],
+  [
+   "common",
+   "공통(K뷰티)"
+  ]
+ ],
+ "sources": {
+  "dash": {
+   "name": "Dash Social — Trending Instagram Hashtags (Nov 2026)",
+   "url": "https://www.dashsocial.com/blog/instagram-hashtags",
+   "note": "Oct 2–31, 2026 공개 게시물 기준 월간 게시물 수(누적 아님)"
+  },
+  "dpk": {
+   "name": "Display Purposes — #kbeauty 연관 태그",
+   "url": "https://displaypurposes.com/hashtags/hashtag/kbeauty",
+   "note": "#kbeauty 게시물 중 함께 쓰인 비율(%)"
+  },
+  "dpe": {
+   "name": "Display Purposes — #eyemakeup 연관 태그",
+   "url": "https://displaypurposes.com/hashtags/hashtag/eyemakeup",
+   "note": "#eyemakeup 게시물 중 함께 쓰인 비율(%)"
+  },
+  "ht": {
+   "name": "hashtagtools.io — Beauty Hashtags 2026",
+   "url": "https://hashtagtools.io/blog/beauty-influencer-instagram-hashtags-makeup-skincare-2026",
+   "note": "K뷰티 핵심 태그 목록(수치 없음)"
+  },
+  "joah": {
+   "name": "JOAH — 韓国っぽメイク ハッシュタグ",
+   "url": "https://joah-girls.com/articles/qG6Hm",
+   "note": "#립스타그램 #눈스타그램 #블러셔 권장(수치 없음)"
+  },
+  "ul": {
+   "name": "ユーザーローカル AIハッシュタグ (#韓国コスメ 関連) — 검색 결과 요약 기준",
+   "url": "https://instagram.userlocal.jp/hashtags/search?hashtags=%E9%9F%93%E5%9B%BD%E3%82%B3%E3%82%B9%E3%83%A1",
+   "note": "연관 태그 목록(본문 직접 열람은 403, 검색 요약으로 확인)"
+  },
+  "kr": {
+   "name": "15korea / mo-la — 韓国語 人気ハッシュタグ",
+   "url": "https://15korea.com/korean/korean-tag/",
+   "note": "#인생템 #발색샷 #꿀팁 #뷰티스타그램 등(수치 없음)"
+  },
+  "cur": {
+   "name": "큐레이션",
+   "url": "",
+   "note": "공개 출처에서 사용량을 확인하지 못한 태그 — 수치 미표기"
+  },
+  "ig": {
+   "name": "Instagram 앱 검색",
+   "url": "https://www.instagram.com/explore/",
+   "note": "검색창 해시태그 자동완성에 표시된 누적 게시물 수(릴스만 따로 집계되지 않음) · 조회 2026-11-20 14:36~14:41, 추가 한국어 21개 14:53"
+  }
+ },
+ "banned": [
+  "#선팔",
+  "#맞팔",
+  "#좋아요반사",
+  "#팔로우반사",
+  "#소통",
+  "#followforfollow",
+  "#follow4follow",
+  "#like4like",
+  "#l4l",
+  "#f4f",
+  "#いいね返し",
+  "#フォロバ",
+  "#相互フォロー",
+  "#いいねした人で気になった人フォロー",
+  "#시술",
+  "#피부과",
+  "#리프팅",
+  "#레이저",
+  "#보톡스",
+  "#필러",
+  "#여드름치료",
+  "#주름개선",
+  "#미백효과",
+  "#효과보장",
+  "#전후사진",
+  "#before_after",
+  "#beforeafter",
+  "#babybotox",
+  "#美容医療",
+  "#ボトックス",
+  "#ダーマペン"
+ ],
+ "tags": {
+  "mix_je": [
+   {
+    "tag": "#피부관리",
+    "lang": "KO",
+    "ja": "肌管理・肌ケア",
+    "en": "skin care / skin management",
+    "cats": [
+     "skincare"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 352만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 3520000.0
+   },
+   {
+    "tag": "#스킨케어",
+    "lang": "KO",
+    "ja": "スキンケア",
+    "en": "skincare",
+    "cats": [
+     "skincare"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 159만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 1590000.0
+   },
+   {
+    "tag": "#skincareroutine",
+    "lang": "EN",
+    "ja": "スキンケアルーティン",
+    "en": "skincareroutine",
+    "cats": [
+     "skincare"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 3,925만 (누적)"
+     },
+     {
+      "s": "dash",
+      "v": "63.5K (2026-10 월간 게시물)"
+     },
+     {
+      "s": "dpk",
+      "v": "21.46%"
+     }
+    ],
+    "n": 39250000.0
+   },
+   {
+    "tag": "#glowingskin",
+    "lang": "EN",
+    "ja": "ツヤ肌",
+    "en": "glowingskin",
+    "cats": [
+     "skincare",
+     "common"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 2,155만 (누적)"
+     },
+     {
+      "s": "dash",
+      "v": "25.9K (2026-10 월간 게시물)"
+     }
+    ],
+    "n": 21550000.0
+   },
+   {
+    "tag": "#スキンケア",
+    "lang": "JA",
+    "ja": "スキンケア",
+    "en": "skincare",
+    "cats": [
+     "skincare"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 631만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 6310000.0,
+    "ko": "스킨케어"
+   },
+   {
+    "tag": "#뷰티스타그램",
+    "lang": "KO",
+    "ja": "ビューティースタグラム",
+    "en": "beauty-stagram",
+    "cats": [
+     "common"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 530만 (누적)"
+     },
+     {
+      "s": "kr",
+      "v": ""
+     }
+    ],
+    "n": 5300000.0
+   },
+   {
+    "tag": "#코덕",
+    "lang": "KO",
+    "ja": "コスメオタク",
+    "en": "cosmetics lover",
+    "cats": [
+     "common"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 275만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 2750000.0
+   },
+   {
+    "tag": "#화장품추천",
+    "lang": "KO",
+    "ja": "コスメおすすめ",
+    "en": "cosmetics recommendation",
+    "cats": [
+     "common"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 109만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 1090000.0
+   },
+   {
+    "tag": "#물광피부",
+    "lang": "KO",
+    "ja": "水光肌(ツヤ肌)",
+    "en": "dewy glass skin",
+    "cats": [
+     "skincare"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 56.2만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 562000.0
+   },
+   {
+    "tag": "#수분크림",
+    "lang": "KO",
+    "ja": "保湿クリーム",
+    "en": "moisturizing cream",
+    "cats": [
+     "skincare"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 56.1만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 561000.0
+   },
+   {
+    "tag": "#앰플추천",
+    "lang": "KO",
+    "ja": "アンプルおすすめ",
+    "en": "ampoule recommendation",
+    "cats": [
+     "skincare"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 27.9만 (누적, 조회 2026-11-20 14:53)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 279000.0
+   },
+   {
+    "tag": "#세럼추천",
+    "lang": "KO",
+    "ja": "美容液おすすめ",
+    "en": "serum recommendation",
+    "cats": [
+     "skincare"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 21.3만 (누적, 조회 2026-11-20 14:53)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 213000.0
+   },
+   {
+    "tag": "#K뷰티",
+    "lang": "KO",
+    "ja": "韓国ビューティー",
+    "en": "K-beauty",
+    "cats": [
+     "common"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 18.3만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 183000.0
+   },
+   {
+    "tag": "#기초케어",
+    "lang": "KO",
+    "ja": "基礎ケア",
+    "en": "basic skincare",
+    "cats": [
+     "skincare"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 12.9만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 129000.0
+   },
+   {
+    "tag": "#beauty",
+    "lang": "EN",
+    "ja": "美容",
+    "en": "beauty",
+    "cats": [
+     "common"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 5.8억 (누적)"
+     },
+     {
+      "s": "dash",
+      "v": "31.1K (2026-10 월간 게시물)"
+     },
+     {
+      "s": "dpk",
+      "v": "22.81%"
+     },
+     {
+      "s": "dpe",
+      "v": "23.34%"
+     }
+    ],
+    "n": 580000000.0
+   },
+   {
+    "tag": "#skincaretips",
+    "lang": "EN",
+    "ja": "スキンケアのコツ",
+    "en": "skincaretips",
+    "cats": [
+     "skincare",
+     "info"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 1,649만 (누적)"
+     },
+     {
+      "s": "dash",
+      "v": "20.7K (2026-10 월간 게시물)"
+     },
+     {
+      "s": "dpk",
+      "v": "6.54%"
+     }
+    ],
+    "n": 16490000.0
+   },
+   {
+    "tag": "#skincareproducts",
+    "lang": "EN",
+    "ja": "スキンケア製品",
+    "en": "skincareproducts",
+    "cats": [
+     "skincare"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 1,362만 (누적)"
+     },
+     {
+      "s": "dpk",
+      "v": "8.17%"
+     }
+    ],
+    "n": 13620000.0
+   },
+   {
+    "tag": "#kbeauty",
+    "lang": "EN",
+    "ja": "韓国ビューティー",
+    "en": "kbeauty",
+    "cats": [
+     "common"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 1,126만 (누적)"
+     },
+     {
+      "s": "dash",
+      "v": "28.7K (2026-10 월간 게시물)"
+     },
+     {
+      "s": "ht",
+      "v": ""
+     }
+    ],
+    "n": 11260000.0
+   },
+   {
+    "tag": "#morningroutine",
+    "lang": "EN",
+    "ja": "朝のルーティン",
+    "en": "morningroutine",
+    "cats": [
+     "skincare"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 711만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 7110000.0
+   },
+   {
+    "tag": "#sunscreen",
+    "lang": "EN",
+    "ja": "日焼け止め",
+    "en": "sunscreen",
+    "cats": [
+     "skincare"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 565만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 5650000.0
+   },
+   {
+    "tag": "#koreanskincare",
+    "lang": "EN",
+    "ja": "韓国スキンケア",
+    "en": "koreanskincare",
+    "cats": [
+     "skincare",
+     "common"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 526만 (누적)"
+     },
+     {
+      "s": "dpk",
+      "v": "23.26%"
+     },
+     {
+      "s": "ht",
+      "v": ""
+     }
+    ],
+    "n": 5260000.0
+   },
+   {
+    "tag": "#skincarecommunity",
+    "lang": "EN",
+    "ja": "スキンケア仲間",
+    "en": "skincarecommunity",
+    "cats": [
+     "skincare"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 508만 (누적)"
+     },
+     {
+      "s": "dpk",
+      "v": "9.80%"
+     }
+    ],
+    "n": 5080000.0
+   },
+   {
+    "tag": "#韓国コスメ",
+    "lang": "JA",
+    "ja": "韓国コスメ",
+    "en": "Korean cosmetics",
+    "cats": [
+     "common"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 430만 (누적)"
+     },
+     {
+      "s": "ul",
+      "v": ""
+     }
+    ],
+    "n": 4300000.0,
+    "ko": "한국 화장품"
+   },
+   {
+    "tag": "#コスメ好きさんと繋がりたい",
+    "lang": "JA",
+    "ja": "コスメ好きと繋がりたい",
+    "en": "connect with cosmetics lovers",
+    "cats": [
+     "common"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 290만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 2900000.0,
+    "ko": "화장품 좋아하는 사람과 소통하고 싶어요"
+   },
+   {
+    "tag": "#保湿",
+    "lang": "JA",
+    "ja": "保湿",
+    "en": "moisturizing",
+    "cats": [
+     "skincare"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 149만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 1490000.0,
+    "ko": "보습"
+   },
+   {
+    "tag": "#美肌ケア",
+    "lang": "JA",
+    "ja": "美肌ケア",
+    "en": "skin beauty care",
+    "cats": [
+     "skincare"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 138만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 1380000.0,
+    "ko": "피부 미용 관리"
+   },
+   {
+    "tag": "#プチプラコスメ",
+    "lang": "JA",
+    "ja": "プチプラコスメ",
+    "en": "affordable cosmetics",
+    "cats": [
+     "common"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 115만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 1150000.0,
+    "ko": "저렴이 화장품"
+   },
+   {
+    "tag": "#쿠션추천",
+    "lang": "KO",
+    "ja": "クッションファンデおすすめ",
+    "en": "cushion recommendation",
+    "cats": [
+     "base"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 31.5만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 315000.0
+   },
+   {
+    "tag": "#쿠션팩트",
+    "lang": "KO",
+    "ja": "クッションファンデ",
+    "en": "cushion compact",
+    "cats": [
+     "base"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 12만 (누적, 조회 2026-11-20 14:53)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 120000.0
+   },
+   {
+    "tag": "#concealer",
+    "lang": "EN",
+    "ja": "コンシーラー",
+    "en": "concealer",
+    "cats": [
+     "base"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 471만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 4710000.0
+   },
+   {
+    "tag": "#cushion",
+    "lang": "EN",
+    "ja": "クッション",
+    "en": "cushion",
+    "cats": [
+     "base"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 361만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 3610000.0
+   },
+   {
+    "tag": "#ファンデーション",
+    "lang": "JA",
+    "ja": "ファンデーション",
+    "en": "foundation",
+    "cats": [
+     "base"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 45.9만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 459000.0,
+    "ko": "파운데이션"
+   },
+   {
+    "tag": "#베이스메이크업",
+    "lang": "KO",
+    "ja": "ベースメイク",
+    "en": "base makeup",
+    "cats": [
+     "base"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 9.8만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 98000.0
+   },
+   {
+    "tag": "#파운데이션추천",
+    "lang": "KO",
+    "ja": "ファンデおすすめ",
+    "en": "foundation recommendation",
+    "cats": [
+     "base"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 7.9만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 79000.0
+   },
+   {
+    "tag": "#물광메이크업",
+    "lang": "KO",
+    "ja": "水光メイク(ツヤメイク)",
+    "en": "dewy makeup",
+    "cats": [
+     "base"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 5.5만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 55000.0
+   },
+   {
+    "tag": "#프라이머",
+    "lang": "KO",
+    "ja": "化粧下地(プライマー)",
+    "en": "primer",
+    "cats": [
+     "base"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 5.2만 (누적, 조회 2026-11-20 14:53)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 52000.0
+   },
+   {
+    "tag": "#컨실러추천",
+    "lang": "KO",
+    "ja": "コンシーラーおすすめ",
+    "en": "concealer recommendation",
+    "cats": [
+     "base"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 4.1만 (누적, 조회 2026-11-20 14:53)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 41000.0
+   },
+   {
+    "tag": "#beautytips",
+    "lang": "EN",
+    "ja": "美容のコツ",
+    "en": "beautytips",
+    "cats": [
+     "common",
+     "info"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 1,597만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 15970000.0
+   },
+   {
+    "tag": "#koreanmakeup",
+    "lang": "EN",
+    "ja": "韓国メイク",
+    "en": "koreanmakeup",
+    "cats": [
+     "base",
+     "common"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 316만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 3160000.0
+   },
+   {
+    "tag": "#koreanbeauty",
+    "lang": "EN",
+    "ja": "韓国美容",
+    "en": "koreanbeauty",
+    "cats": [
+     "common"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 268만 (누적)"
+     },
+     {
+      "s": "dpk",
+      "v": "14.06%"
+     },
+     {
+      "s": "ht",
+      "v": ""
+     }
+    ],
+    "n": 2680000.0
+   },
+   {
+    "tag": "#primer",
+    "lang": "EN",
+    "ja": "下地",
+    "en": "primer",
+    "cats": [
+     "base"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 239만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 2390000.0
+   },
+   {
+    "tag": "#美容垢",
+    "lang": "JA",
+    "ja": "美容アカウント",
+    "en": "beauty account",
+    "cats": [
+     "common"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 80.4만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 804000.0,
+    "ko": "뷰티 계정"
+   },
+   {
+    "tag": "#ベースメイク",
+    "lang": "JA",
+    "ja": "ベースメイク",
+    "en": "base makeup",
+    "cats": [
+     "base"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 43.1만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 431000.0,
+    "ko": "베이스 메이크업"
+   },
+   {
+    "tag": "#속눈썹",
+    "lang": "KO",
+    "ja": "まつげ",
+    "en": "eyelashes",
+    "cats": [
+     "eye"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 188만 (누적, 조회 2026-11-20 14:53)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 1880000.0
+   },
+   {
+    "tag": "#아이메이크업",
+    "lang": "KO",
+    "ja": "アイメイク",
+    "en": "eye makeup",
+    "cats": [
+     "eye"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 38.4만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 384000.0
+   },
+   {
+    "tag": "#makeuptutorial",
+    "lang": "EN",
+    "ja": "メイク講座",
+    "en": "makeuptutorial",
+    "cats": [
+     "eye",
+     "grwm"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 6,603만 (누적)"
+     },
+     {
+      "s": "dpe",
+      "v": "19.04%"
+     }
+    ],
+    "n": 66030000.0
+   },
+   {
+    "tag": "#eyebrows",
+    "lang": "EN",
+    "ja": "眉",
+    "en": "eyebrows",
+    "cats": [
+     "eye"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 2,691만 (누적)"
+     },
+     {
+      "s": "dpe",
+      "v": "13.38%"
+     }
+    ],
+    "n": 26910000.0
+   },
+   {
+    "tag": "#アイメイク",
+    "lang": "JA",
+    "ja": "アイメイク",
+    "en": "eye makeup",
+    "cats": [
+     "eye"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 119만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 1190000.0,
+    "ko": "아이 메이크업"
+   },
+   {
+    "tag": "#아이섀도우",
+    "lang": "KO",
+    "ja": "アイシャドウ",
+    "en": "eyeshadow",
+    "cats": [
+     "eye"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 19.6만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 196000.0
+   },
+   {
+    "tag": "#눈스타그램",
+    "lang": "KO",
+    "ja": "目元スタグラム",
+    "en": "eye-stagram",
+    "cats": [
+     "eye"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 17.1만 (누적)"
+     },
+     {
+      "s": "joah",
+      "v": ""
+     }
+    ],
+    "n": 171000.0
+   },
+   {
+    "tag": "#마스카라",
+    "lang": "KO",
+    "ja": "マスカラ",
+    "en": "mascara",
+    "cats": [
+     "eye"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 16.8만 (누적, 조회 2026-11-20 14:53)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 168000.0
+   },
+   {
+    "tag": "#아이라이너",
+    "lang": "KO",
+    "ja": "アイライナー",
+    "en": "eyeliner",
+    "cats": [
+     "eye"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 10.7만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 107000.0
+   },
+   {
+    "tag": "#섀도우추천",
+    "lang": "KO",
+    "ja": "シャドウおすすめ",
+    "en": "eyeshadow recommendation",
+    "cats": [
+     "eye"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 9.8만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 98000.0
+   },
+   {
+    "tag": "#instamakeup",
+    "lang": "EN",
+    "ja": "インスタメイク",
+    "en": "instamakeup",
+    "cats": [
+     "eye"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 2,489만 (누적)"
+     },
+     {
+      "s": "dpe",
+      "v": "11.72%"
+     }
+    ],
+    "n": 24890000.0
+   },
+   {
+    "tag": "#eyeshadow",
+    "lang": "EN",
+    "ja": "アイシャドウ",
+    "en": "eyeshadow",
+    "cats": [
+     "eye"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 2,483만 (누적)"
+     },
+     {
+      "s": "dpe",
+      "v": "30.41%"
+     }
+    ],
+    "n": 24830000.0
+   },
+   {
+    "tag": "#makeuplook",
+    "lang": "EN",
+    "ja": "メイクルック",
+    "en": "makeuplook",
+    "cats": [
+     "eye"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 2,149만 (누적)"
+     },
+     {
+      "s": "dpe",
+      "v": "15.13%"
+     }
+    ],
+    "n": 21490000.0
+   },
+   {
+    "tag": "#makeupideas",
+    "lang": "EN",
+    "ja": "メイクアイデア",
+    "en": "makeupideas",
+    "cats": [
+     "eye"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 2,147만 (누적)"
+     },
+     {
+      "s": "dpe",
+      "v": "15.16%"
+     }
+    ],
+    "n": 21470000.0
+   },
+   {
+    "tag": "#makeupoftheday",
+    "lang": "EN",
+    "ja": "今日のメイク",
+    "en": "makeupoftheday",
+    "cats": [
+     "eye",
+     "grwm"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 2,052만 (누적)"
+     },
+     {
+      "s": "dpe",
+      "v": "14.31%"
+     }
+    ],
+    "n": 20520000.0
+   },
+   {
+    "tag": "#eyeliner",
+    "lang": "EN",
+    "ja": "アイライナー",
+    "en": "eyeliner",
+    "cats": [
+     "eye"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 1,973만 (누적)"
+     },
+     {
+      "s": "dpe",
+      "v": "14.48%"
+     }
+    ],
+    "n": 19730000.0
+   },
+   {
+    "tag": "#アイシャドウ",
+    "lang": "JA",
+    "ja": "アイシャドウ",
+    "en": "eyeshadow",
+    "cats": [
+     "eye"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 102만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 1020000.0,
+    "ko": "아이섀도우"
+   },
+   {
+    "tag": "#틴트추천",
+    "lang": "KO",
+    "ja": "ティントおすすめ",
+    "en": "tint recommendation",
+    "cats": [
+     "lip"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 27.7만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 277000.0
+   },
+   {
+    "tag": "#립밤",
+    "lang": "KO",
+    "ja": "リップバーム",
+    "en": "lip balm",
+    "cats": [
+     "lip"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 24.7만 (누적, 조회 2026-11-20 14:53)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 247000.0
+   },
+   {
+    "tag": "#lipgloss",
+    "lang": "EN",
+    "ja": "リップグロス",
+    "en": "lipgloss",
+    "cats": [
+     "lip"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 1,763만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 17630000.0
+   },
+   {
+    "tag": "#mlbb",
+    "lang": "EN",
+    "ja": "自分の唇っぽい色(MLBB)",
+    "en": "my lips but better",
+    "cats": [
+     "lip"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 754만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 7540000.0
+   },
+   {
+    "tag": "#リップ",
+    "lang": "JA",
+    "ja": "リップ",
+    "en": "lip",
+    "cats": [
+     "lip"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 228만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 2280000.0,
+    "ko": "립"
+   },
+   {
+    "tag": "#립추천",
+    "lang": "KO",
+    "ja": "リップおすすめ",
+    "en": "lip recommendation",
+    "cats": [
+     "lip"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 20.8만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 208000.0
+   },
+   {
+    "tag": "#립스틱추천",
+    "lang": "KO",
+    "ja": "口紅おすすめ",
+    "en": "lipstick recommendation",
+    "cats": [
+     "lip"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 19.3만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 193000.0
+   },
+   {
+    "tag": "#립스타그램",
+    "lang": "KO",
+    "ja": "リップスタグラム",
+    "en": "lip-stagram",
+    "cats": [
+     "lip"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 19.2만 (누적)"
+     },
+     {
+      "s": "joah",
+      "v": ""
+     }
+    ],
+    "n": 192000.0
+   },
+   {
+    "tag": "#립메이크업",
+    "lang": "KO",
+    "ja": "リップメイク",
+    "en": "lip makeup",
+    "cats": [
+     "lip"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 10.6만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 106000.0
+   },
+   {
+    "tag": "#립발색",
+    "lang": "KO",
+    "ja": "リップ発色",
+    "en": "lip swatch",
+    "cats": [
+     "lip"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 6.7만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 67000.0
+   },
+   {
+    "tag": "#liptint",
+    "lang": "EN",
+    "ja": "リップティント",
+    "en": "liptint",
+    "cats": [
+     "lip"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 252만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 2520000.0
+   },
+   {
+    "tag": "#ティント",
+    "lang": "JA",
+    "ja": "ティント",
+    "en": "tint",
+    "cats": [
+     "lip"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 52.8만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 528000.0,
+    "ko": "틴트"
+   },
+   {
+    "tag": "#블러셔",
+    "lang": "KO",
+    "ja": "チーク",
+    "en": "blusher",
+    "cats": [
+     "blush"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 22.4만 (누적)"
+     },
+     {
+      "s": "joah",
+      "v": ""
+     }
+    ],
+    "n": 224000.0
+   },
+   {
+    "tag": "#블러셔추천",
+    "lang": "KO",
+    "ja": "チークおすすめ",
+    "en": "blush recommendation",
+    "cats": [
+     "blush"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 12.1만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 121000.0
+   },
+   {
+    "tag": "#blush",
+    "lang": "EN",
+    "ja": "チーク",
+    "en": "blush",
+    "cats": [
+     "blush"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 687만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 6870000.0
+   },
+   {
+    "tag": "#contour",
+    "lang": "EN",
+    "ja": "シェーディング",
+    "en": "contour",
+    "cats": [
+     "blush"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 615만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 6150000.0
+   },
+   {
+    "tag": "#チーク",
+    "lang": "JA",
+    "ja": "チーク",
+    "en": "blush",
+    "cats": [
+     "blush"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 47.4만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 474000.0,
+    "ko": "블러셔(치크)"
+   },
+   {
+    "tag": "#치크",
+    "lang": "KO",
+    "ja": "チーク",
+    "en": "cheek",
+    "cats": [
+     "blush"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 6.8만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 68000.0
+   },
+   {
+    "tag": "#크림블러셔",
+    "lang": "KO",
+    "ja": "クリームチーク",
+    "en": "cream blush",
+    "cats": [
+     "blush"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 1.9만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 19000.0
+   },
+   {
+    "tag": "#블러셔발색",
+    "lang": "KO",
+    "ja": "チーク発色",
+    "en": "blush swatch",
+    "cats": [
+     "blush"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 1000+ (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": null
+   },
+   {
+    "tag": "#파우더블러셔",
+    "lang": "KO",
+    "ja": "パウダーチーク",
+    "en": "powder blush",
+    "cats": [
+     "blush"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 1000+ (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": null
+   },
+   {
+    "tag": "#핑크블러셔",
+    "lang": "KO",
+    "ja": "ピンクチーク",
+    "en": "pink blush",
+    "cats": [
+     "blush"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 5000+ (누적, 조회 2026-11-20 14:53)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": null
+   },
+   {
+    "tag": "#makeuplover",
+    "lang": "EN",
+    "ja": "メイク好き",
+    "en": "makeuplover",
+    "cats": [
+     "common"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 4,466만 (누적)"
+     },
+     {
+      "s": "dpe",
+      "v": "19.61%"
+     }
+    ],
+    "n": 44660000.0
+   },
+   {
+    "tag": "#highlighter",
+    "lang": "EN",
+    "ja": "ハイライト",
+    "en": "highlighter",
+    "cats": [
+     "blush"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 543만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 5430000.0
+   },
+   {
+    "tag": "#クリームチーク",
+    "lang": "JA",
+    "ja": "クリームチーク",
+    "en": "cream blush",
+    "cats": [
+     "blush"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 4.3만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 43000.0,
+    "ko": "크림 블러셔"
+   },
+   {
+    "tag": "#꿀팁",
+    "lang": "KO",
+    "ja": "お役立ち情報",
+    "en": "useful tips",
+    "cats": [
+     "info"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 109만 (누적)"
+     },
+     {
+      "s": "kr",
+      "v": ""
+     }
+    ],
+    "n": 1090000.0
+   },
+   {
+    "tag": "#뷰티꿀팁",
+    "lang": "KO",
+    "ja": "美容の裏ワザ",
+    "en": "beauty tips",
+    "cats": [
+     "info"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 13.6만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 136000.0
+   },
+   {
+    "tag": "#beautyblogger",
+    "lang": "EN",
+    "ja": "美容ブロガー",
+    "en": "beautyblogger",
+    "cats": [
+     "info"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 1,864만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 18640000.0
+   },
+   {
+    "tag": "#コスメレビュー",
+    "lang": "JA",
+    "ja": "コスメレビュー",
+    "en": "cosmetics review",
+    "cats": [
+     "info"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 72.4만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 724000.0,
+    "ko": "화장품 리뷰"
+   },
+   {
+    "tag": "#화장품리뷰",
+    "lang": "KO",
+    "ja": "コスメレビュー",
+    "en": "cosmetics review",
+    "cats": [
+     "info"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 9만 (누적, 조회 2026-11-20 14:53)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 90000.0
+   },
+   {
+    "tag": "#신상리뷰",
+    "lang": "KO",
+    "ja": "新作レビュー",
+    "en": "new product review",
+    "cats": [
+     "info"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 7.6만 (누적, 조회 2026-11-20 14:53)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 76000.0
+   },
+   {
+    "tag": "#뷰티정보",
+    "lang": "KO",
+    "ja": "美容情報",
+    "en": "beauty info",
+    "cats": [
+     "info"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 3.7만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 37000.0
+   },
+   {
+    "tag": "#뷰티리뷰",
+    "lang": "KO",
+    "ja": "美容レビュー",
+    "en": "beauty review",
+    "cats": [
+     "info"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 3.2만 (누적, 조회 2026-11-20 14:53)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 32000.0
+   },
+   {
+    "tag": "#메이크업팁",
+    "lang": "KO",
+    "ja": "メイクのコツ",
+    "en": "makeup tips",
+    "cats": [
+     "info"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 2.2만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 22000.0
+   },
+   {
+    "tag": "#makeuptips",
+    "lang": "EN",
+    "ja": "メイクのコツ",
+    "en": "makeuptips",
+    "cats": [
+     "info"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 328만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 3280000.0
+   },
+   {
+    "tag": "#beautyhacks",
+    "lang": "EN",
+    "ja": "美容の裏ワザ",
+    "en": "beautyhacks",
+    "cats": [
+     "info"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 286만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 2860000.0
+   },
+   {
+    "tag": "#美容情報",
+    "lang": "JA",
+    "ja": "美容情報",
+    "en": "beauty info",
+    "cats": [
+     "info"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 23.8만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 238000.0,
+    "ko": "뷰티 정보"
+   },
+   {
+    "tag": "#GRWM",
+    "lang": "KO",
+    "ja": "一緒に準備(GRWM)",
+    "en": "get ready with me",
+    "cats": [
+     "grwm"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 1,147만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 11470000.0
+   },
+   {
+    "tag": "#오늘의메이크업",
+    "lang": "KO",
+    "ja": "今日のメイク",
+    "en": "makeup of the day",
+    "cats": [
+     "grwm"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 4.9만 (누적, 조회 2026-11-20 14:53)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 49000.0
+   },
+   {
+    "tag": "#motd",
+    "lang": "EN",
+    "ja": "今日のメイク",
+    "en": "makeup of the day",
+    "cats": [
+     "grwm"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 2,076만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 20760000.0
+   },
+   {
+    "tag": "#今日のメイク",
+    "lang": "JA",
+    "ja": "今日のメイク",
+    "en": "makeup of the day",
+    "cats": [
+     "grwm"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 114만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 1140000.0,
+    "ko": "오늘의 메이크업"
+   },
+   {
+    "tag": "#뷰티릴스",
+    "lang": "KO",
+    "ja": "美容リール",
+    "en": "beauty reels",
+    "cats": [
+     "grwm"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 2.4만 (누적, 조회 2026-11-20 14:53)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 24000.0
+   },
+   {
+    "tag": "#겟레디윗미",
+    "lang": "KO",
+    "ja": "ゲットレディウィズミー",
+    "en": "get ready with me",
+    "cats": [
+     "grwm"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 1.7만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 17000.0
+   },
+   {
+    "tag": "#메이크업영상",
+    "lang": "KO",
+    "ja": "メイク動画",
+    "en": "makeup video",
+    "cats": [
+     "grwm"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 1.5만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 15000.0
+   },
+   {
+    "tag": "#같이준비해요",
+    "lang": "KO",
+    "ja": "一緒に準備しよう",
+    "en": "get ready together",
+    "cats": [
+     "grwm"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 500+ (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": null
+   },
+   {
+    "tag": "#출근메이크업",
+    "lang": "KO",
+    "ja": "出勤メイク",
+    "en": "work makeup",
+    "cats": [
+     "grwm"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 5000+ (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": null
+   },
+   {
+    "tag": "#naturalmakeup",
+    "lang": "EN",
+    "ja": "ナチュラルメイク",
+    "en": "naturalmakeup",
+    "cats": [
+     "grwm"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 890만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 8900000.0
+   },
+   {
+    "tag": "#softglam",
+    "lang": "EN",
+    "ja": "ソフトグラム",
+    "en": "softglam",
+    "cats": [
+     "grwm"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 519만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 5190000.0
+   },
+   {
+    "tag": "#メイク動画",
+    "lang": "JA",
+    "ja": "メイク動画",
+    "en": "makeup video",
+    "cats": [
+     "grwm"
+    ],
+    "src": [
+     {
+      "s": "ig",
+      "v": "게시물 44.9만 (누적)"
+     },
+     {
+      "s": "cur",
+      "v": ""
+     }
+    ],
+    "n": 449000.0,
+    "ko": "메이크업 영상"
+   }
+  ]
+ },
+ "sets": {
+  "mix_je.skincare": {
+   "post": [
+    "#피부관리",
+    "#스킨케어",
+    "#skincareroutine",
+    "#glowingskin",
+    "#スキンケア"
+   ],
+   "comment": [
+    "#뷰티스타그램",
+    "#코덕",
+    "#화장품추천",
+    "#물광피부",
+    "#수분크림",
+    "#앰플추천",
+    "#세럼추천",
+    "#K뷰티",
+    "#기초케어",
+    "#beauty",
+    "#skincaretips",
+    "#skincareproducts",
+    "#kbeauty",
+    "#morningroutine",
+    "#sunscreen",
+    "#koreanskincare",
+    "#skincarecommunity",
+    "#韓国コスメ",
+    "#コスメ好きさんと繋がりたい",
+    "#保湿",
+    "#美肌ケア",
+    "#プチプラコスメ"
+   ]
+  },
+  "mix_je.base": {
+   "post": [
+    "#쿠션추천",
+    "#쿠션팩트",
+    "#concealer",
+    "#cushion",
+    "#ファンデーション"
+   ],
+   "comment": [
+    "#뷰티스타그램",
+    "#코덕",
+    "#화장품추천",
+    "#K뷰티",
+    "#베이스메이크업",
+    "#파운데이션추천",
+    "#물광메이크업",
+    "#프라이머",
+    "#컨실러추천",
+    "#beauty",
+    "#glowingskin",
+    "#beautytips",
+    "#kbeauty",
+    "#koreanskincare",
+    "#koreanmakeup",
+    "#koreanbeauty",
+    "#primer",
+    "#韓国コスメ",
+    "#コスメ好きさんと繋がりたい",
+    "#プチプラコスメ",
+    "#美容垢",
+    "#ベースメイク"
+   ]
+  },
+  "mix_je.eye": {
+   "post": [
+    "#속눈썹",
+    "#아이메이크업",
+    "#makeuptutorial",
+    "#eyebrows",
+    "#アイメイク"
+   ],
+   "comment": [
+    "#뷰티스타그램",
+    "#코덕",
+    "#화장품추천",
+    "#아이섀도우",
+    "#K뷰티",
+    "#눈스타그램",
+    "#마스카라",
+    "#아이라이너",
+    "#섀도우추천",
+    "#beauty",
+    "#instamakeup",
+    "#eyeshadow",
+    "#glowingskin",
+    "#makeuplook",
+    "#makeupideas",
+    "#makeupoftheday",
+    "#eyeliner",
+    "#韓国コスメ",
+    "#コスメ好きさんと繋がりたい",
+    "#プチプラコスメ",
+    "#アイシャドウ",
+    "#美容垢"
+   ]
+  },
+  "mix_je.lip": {
+   "post": [
+    "#틴트추천",
+    "#립밤",
+    "#lipgloss",
+    "#mlbb",
+    "#リップ"
+   ],
+   "comment": [
+    "#뷰티스타그램",
+    "#코덕",
+    "#화장품추천",
+    "#립추천",
+    "#립스틱추천",
+    "#립스타그램",
+    "#K뷰티",
+    "#립메이크업",
+    "#립발색",
+    "#beauty",
+    "#glowingskin",
+    "#beautytips",
+    "#kbeauty",
+    "#koreanskincare",
+    "#koreanmakeup",
+    "#koreanbeauty",
+    "#liptint",
+    "#韓国コスメ",
+    "#コスメ好きさんと繋がりたい",
+    "#プチプラコスメ",
+    "#美容垢",
+    "#ティント"
+   ]
+  },
+  "mix_je.blush": {
+   "post": [
+    "#블러셔",
+    "#블러셔추천",
+    "#blush",
+    "#contour",
+    "#チーク"
+   ],
+   "comment": [
+    "#뷰티스타그램",
+    "#코덕",
+    "#화장품추천",
+    "#K뷰티",
+    "#치크",
+    "#크림블러셔",
+    "#블러셔발색",
+    "#파우더블러셔",
+    "#핑크블러셔",
+    "#beauty",
+    "#makeuplover",
+    "#glowingskin",
+    "#beautytips",
+    "#kbeauty",
+    "#highlighter",
+    "#koreanskincare",
+    "#koreanmakeup",
+    "#韓国コスメ",
+    "#コスメ好きさんと繋がりたい",
+    "#プチプラコスメ",
+    "#美容垢",
+    "#クリームチーク"
+   ]
+  },
+  "mix_je.info": {
+   "post": [
+    "#꿀팁",
+    "#뷰티꿀팁",
+    "#beautyblogger",
+    "#skincaretips",
+    "#コスメレビュー"
+   ],
+   "comment": [
+    "#뷰티스타그램",
+    "#코덕",
+    "#화장품추천",
+    "#K뷰티",
+    "#화장품리뷰",
+    "#신상리뷰",
+    "#뷰티정보",
+    "#뷰티리뷰",
+    "#메이크업팁",
+    "#beauty",
+    "#glowingskin",
+    "#beautytips",
+    "#kbeauty",
+    "#koreanskincare",
+    "#makeuptips",
+    "#koreanmakeup",
+    "#beautyhacks",
+    "#韓国コスメ",
+    "#コスメ好きさんと繋がりたい",
+    "#プチプラコスメ",
+    "#美容垢",
+    "#美容情報"
+   ]
+  },
+  "mix_je.grwm": {
+   "post": [
+    "#GRWM",
+    "#오늘의메이크업",
+    "#makeuptutorial",
+    "#motd",
+    "#今日のメイク"
+   ],
+   "comment": [
+    "#뷰티스타그램",
+    "#코덕",
+    "#화장품추천",
+    "#K뷰티",
+    "#뷰티릴스",
+    "#겟레디윗미",
+    "#메이크업영상",
+    "#같이준비해요",
+    "#출근메이크업",
+    "#beauty",
+    "#glowingskin",
+    "#makeupoftheday",
+    "#beautytips",
+    "#kbeauty",
+    "#naturalmakeup",
+    "#koreanskincare",
+    "#softglam",
+    "#韓国コスメ",
+    "#コスメ好きさんと繋がりたい",
+    "#プチプラコスメ",
+    "#美容垢",
+    "#メイク動画"
+   ]
+  }
+ },
+ "notes": [
+  "언어 비중 한국어 40% · 영어 35% · 일본어 25%(중국어 제외). 게시글 5개 = 한국어 2 · 영어 2 · 일본어 1 / 댓글 22개 = 한국어 9 · 영어 8 · 일본어 5(22×비율 반올림). 두 세트는 겹치지 않음(대소문자만 다른 태그도 중복으로 봄).",
+  "게시글 세트는 각 언어의 카테고리 전용 태그 중 게시물 수 많은 순, 댓글 세트는 카테고리 + 공통 태그 중 게시물 수 많은 순(미확인 태그는 뒤로).",
+  "일본어 태그는 복사 미리보기 박스와 태그 칩 안에서 한국어 뜻(영어 뜻)을 함께 보여 줌. 복사 버튼은 해시태그만 공백 한 줄로 복사.",
+  "화면에는 각 태그의 일본어 뜻·영어 뜻·게시물 수를 표시하고, 복사 버튼은 태그만 복사.",
+  "게시물 수: Instagram 앱 검색 누적 수치(로그인 열람, 2026-11-20 14:36~14:41) 우선, 그 외 공개 출처(Dash Social·Display Purposes)에서 확인된 값만 표기.",
+  "시술·의료·효능 단정·전후 비교·브랜드 비방·맞팔 유도 태그 제외(금지어 목록 참조)."
+ ]
+};

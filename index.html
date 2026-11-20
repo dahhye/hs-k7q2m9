@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>해시태그 모음</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Noto+Sans+KR:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4ede3;--paper:#fbf7f1;--ink:#3a2f27;--mut:#8a7766;--line:#e3d6c5;--acc:#a8742f;--acc2:#c99a5b;--chip:#efe4d4;--ok:#6b7d58}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#221c17;--paper:#2b241e;--ink:#efe5d8;--mut:#b09d89;--line:#41372e;--acc:#d6a25c;--acc2:#b98a4e;--chip:#352c24;--ok:#93a87e;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans KR","Noto Sans JP",-apple-system,sans-serif;font-weight:400;font-size:15px;line-height:1.6}
+.w{max-width:1040px;margin:0 auto;padding:40px max(16px,env(safe-area-inset-left)) 64px max(16px,env(safe-area-inset-right))}
+.eyebrow{font-family:Montserrat,sans-serif;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--mut)}
+h1{font-family:Montserrat,sans-serif;font-weight:500;font-size:30px;letter-spacing:.08em;text-transform:uppercase;margin:6px 0 4px}
+.sub{color:var(--mut);font-size:14px}
+.upd{display:inline-block;margin-top:10px;font-family:Montserrat,sans-serif;font-size:12px;letter-spacing:.1em;border:1px solid var(--line);border-radius:999px;padding:4px 12px;background:var(--paper)}
+nav{margin:28px 0 8px;display:flex;flex-direction:column;gap:12px}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.tab{font-family:Montserrat,"Noto Sans KR","Noto Sans JP",sans-serif;font-size:13px;letter-spacing:.06em;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.cat{font-size:13px;padding:6px 14px;border-radius:999px;border:1px solid transparent;background:var(--chip);color:var(--ink);cursor:pointer}
+.cat[aria-pressed="true"]{border-color:var(--acc);background:var(--paper);color:var(--acc);font-weight:500}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+@media (max-width:720px){.grid{grid-template-columns:1fr}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px;min-width:0}
+.card h2{margin:0 0 4px;font-family:Montserrat,sans-serif;font-weight:500;font-size:13px;letter-spacing:.18em;text-transform:uppercase;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.card .hint{color:var(--mut);font-size:12.5px;margin-bottom:10px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.t{font-size:13.5px;padding:5px 10px;border-radius:8px;background:var(--chip);display:flex;flex-direction:column;line-height:1.3;max-width:100%}
+.t small{font-size:11px;color:var(--mut);white-space:normal}
+.lg{font-family:Montserrat,sans-serif;font-size:9.5px;letter-spacing:.12em;color:var(--acc);margin-right:4px}
+.pv{margin:0 0 12px;border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.9;word-break:break-word}
+.pv .jm{font-size:11.5px;color:var(--acc);background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:0 6px;margin:0 2px;white-space:nowrap}
+.pv .cap{display:block;font-family:Montserrat,sans-serif;font-size:10px;letter-spacing:.14em;color:var(--mut);margin-bottom:4px}
+.btn{font-family:Montserrat,"Noto Sans KR",sans-serif;font-size:12px;letter-spacing:.06em;border:0;border-radius:8px;padding:8px 14px;background:var(--acc);color:#fff;cursor:pointer;white-space:nowrap}
+.btn.ok{background:var(--ok)}
+.count{font-family:Montserrat,sans-serif;font-size:11px;color:var(--mut);letter-spacing:.08em}
+section{margin-top:40px}
+section>h3{font-family:Montserrat,sans-serif;font-weight:500;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--mut);margin:0 0 10px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:8px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:500;color:var(--mut);font-size:12px;white-space:nowrap}
+td a{color:var(--acc)}
+.mini{font-size:12px;color:var(--mut)}
+ul.notes{padding-left:18px;margin:0;color:var(--ink);font-size:14px}
+.ban{display:flex;flex-wrap:wrap;gap:6px}.ban span{font-size:12.5px;padding:2px 8px;border-radius:6px;border:1px dashed var(--line);color:var(--mut);text-decoration:line-through}
+</style>
+</head>
+<body>
+<div class="w">
+  <div class="eyebrow">k-beauty · skincare · makeup</div>
+  <h1>Hashtag Shelf</h1>
+  <div class="sub">K뷰티 해시태그 모음 · 한국어 40% · English 35% · 日本語 25%</div>
+  <div class="upd" id="upd"></div>
+
+  <nav>
+    <div class="row" id="langs"></div>
+    <div class="row" id="cats"></div>
+  </nav>
+
+  <div class="grid">
+    <div class="card">
+      <h2><span>Post · 5</span><button class="btn" data-copy="post">게시글용 복사</button></h2>
+      <div class="hint" id="postHint"></div>
+      <div class="pv" id="postPv"></div>
+      <div class="tags" id="post"></div>
+    </div>
+    <div class="card">
+      <h2><span>Comment · 22</span><button class="btn" data-copy="comment">댓글용 복사</button></h2>
+      <div class="hint" id="comHint"></div>
+      <div class="pv" id="commentPv"></div>
+      <div class="tags" id="comment"></div>
+    </div>
+  </div>
+
+  <section>
+    <h3>All tags · <span id="allLabel"></span></h3>
+    <div class="tw"><table><thead><tr><th>태그</th><th>언어</th><th>日本語 / 일본어 태그는 한국어 뜻</th><th>English</th><th>카테고리</th><th>확인된 수치</th><th>출처</th></tr></thead><tbody id="all"></tbody></table></div>
+    <div class="mini" style="margin-top:6px">게시물 수 많은 순. Instagram 검색 수치는 누적 게시물 수(릴스 단독 집계 아님)이며, 그 밖의 수치는 공개 출처에서 확인된 값만 표기했습니다. '—'는 확인하지 못한 태그입니다.</div>
+  </section>
+
+  <section>
+    <h3>Notes</h3>
+    <ul class="notes" id="notes"></ul>
+  </section>
+
+  <section>
+    <h3>Excluded (금지·제외 태그)</h3>
+    <div class="ban" id="ban"></div>
+  </section>
+
+  <section>
+    <h3>Sources</h3>
+    <div class="tw"><table><thead><tr><th>출처</th><th>내용</th></tr></thead><tbody id="src"></tbody></table></div>
+  </section>
+</div>
+
+<script src="data.js"></script>
+<script>
+(function(){
+  const D = window.HASHTAG_DATA;
+  const catName = Object.fromEntries(D.cats);
+  let lang = D.langs[0][0], cat = 'skincare';
+  try { const s = JSON.parse(localStorage.getItem('hs-state-pub')||'{}'); if (s.lang && D.sets[s.lang+'.skincare']) lang = s.lang; if (s.cat) cat = s.cat; } catch(e){}
+  const $ = id => document.getElementById(id);
+  $('upd').textContent = 'UPDATED ' + D.updated;
+
+  function chips(el, items, cur, on){
+    el.innerHTML = '';
+    items.forEach(([k,label])=>{
+      const b = document.createElement('button');
+      b.className = el.id==='langs' ? 'tab' : 'cat';
+      b.textContent = label; b.setAttribute('aria-pressed', k===cur);
+      b.onclick = () => on(k); el.appendChild(b);
+    });
+  }
+  function info(t){ return D.tags[lang].find(x=>x.tag===t) || {}; }
+  function preview(el, arr){
+    el.innerHTML = '';
+    const cap=document.createElement('span'); cap.className='cap'; cap.textContent='COPY PREVIEW · 일본어 태그 옆 작은 칩은 한국어 뜻(복사되지 않음)'; el.appendChild(cap);
+    arr.forEach((t,i)=>{ const m=info(t);
+      el.appendChild(document.createTextNode((i?' ':'')+t));
+      if (m.lang==='JA') { const j=document.createElement('span'); j.className='jm'; j.textContent=(m.ko||m.en||''); j.setAttribute('aria-hidden','true'); el.appendChild(document.createTextNode(' ')); el.appendChild(j); }
+    });
+  }
+  function fill(el, arr){
+    el.innerHTML = '';
+    arr.forEach(t=>{ const m=info(t); const s=document.createElement('span'); s.className='t';
+      const top=document.createElement('span'); const lg=document.createElement('span'); lg.className='lg'; lg.textContent=m.lang||''; top.appendChild(lg); top.appendChild(document.createTextNode(t));
+      const sm=document.createElement('small'); const ig=(m.src||[]).find(x=>x.s==='ig'); sm.textContent=(m.lang==='JA'?('뜻: '+(m.ko||'')+' · '+(m.en||'')):((m.ja||'')+' · '+(m.en||'')))+(ig?' · '+ig.v.replace(/\s*\(.*\)$/,''):''); s.appendChild(top); s.appendChild(sm); el.appendChild(s); });
+  }
+  function render(){
+    try { localStorage.setItem('hs-state-pub', JSON.stringify({lang,cat})); } catch(e){}
+    $('langs').hidden = D.langs.length < 2;
+    if (D.langs.length > 1) chips($('langs'), D.langs, lang, k=>{lang=k; render();});
+    chips($('cats'), D.cats.filter(c=>c[0]!=='common'), cat, k=>{cat=k; render();});
+    const set = D.sets[lang+'.'+cat];
+    fill($('post'), set.post); fill($('comment'), set.comment);
+    preview($('postPv'), set.post); preview($('commentPv'), set.comment);
+    $('postHint').textContent = '본문용 5개 — 한국어 2 · 영어 2 · 일본어 1. 각 태그 아래에 뜻 표시, 복사는 해시태그만 한 줄로.';
+    $('comHint').textContent = '첫 댓글용 22개 — 한국어 9 · 영어 8 · 일본어 5. 각 태그 아래에 뜻 표시, 복사는 해시태그만 한 줄로. 게시글 세트와 겹치지 않습니다.';
+    $('allLabel').textContent = catName[cat] + ' + 공통';
+    const rows = D.tags[lang].filter(t=>t.cats.includes(cat)||t.cats.includes('common')).sort((a,b)=>(b.n||0)-(a.n||0));
+    $('all').innerHTML = '';
+    rows.forEach(t=>{
+      const tr = document.createElement('tr');
+      const nums = t.src.filter(s=>s.v).map(s=>s.v+' · '+D.sources[s.s].name.split(' — ')[0]).join('<br>') || '<span class="mini">—</span>';
+      const srcs = t.src.map(s=>{const o=D.sources[s.s]; return o.url?`<a href="${o.url}" target="_blank" rel="noopener">${o.name.split(' — ')[0]}</a>`:o.name;}).join(', ');
+      tr.innerHTML = `<td>${t.tag}</td><td class="mini">${t.lang||''}</td><td class="mini">${t.lang==='JA'?(t.ko||''):(t.ja||'')}</td><td class="mini">${t.en||''}</td><td class="mini">${t.cats.map(c=>catName[c]).join(', ')}</td><td class="mini">${nums}</td><td class="mini">${srcs}</td>`;
+      $('all').appendChild(tr);
+    });
+  }
+  document.querySelectorAll('[data-copy]').forEach(btn=>{
+    btn.addEventListener('click', async ()=>{
+      const set = D.sets[lang+'.'+cat][btn.dataset.copy];
+      const text = set.join(' ');
+      try { await Promise.race([navigator.clipboard.writeText(text), new Promise((_,rej)=>setTimeout(()=>rej(new Error('timeout')),800))]); }
+      catch(e){ const a=document.createElement('textarea'); a.value=text; document.body.appendChild(a); a.select(); try{document.execCommand('copy');}catch(_){} a.remove(); }
+      const o = btn.textContent; btn.textContent = '복사됨 ✓'; btn.classList.add('ok');
+      setTimeout(()=>{btn.textContent=o; btn.classList.remove('ok');}, 1400);
+    });
+  });
+  D.notes.forEach(n=>{ const li=document.createElement('li'); li.textContent=n; $('notes').appendChild(li); });
+  D.banned.forEach(b=>{ const s=document.createElement('span'); s.textContent=b; $('ban').appendChild(s); });
+  Object.values(D.sources).forEach(s=>{
+    const tr=document.createElement('tr');
+    tr.innerHTML = `<td>${s.url?`<a href="${s.url}" target="_blank" rel="noopener">${s.name}</a>`:s.name}</td><td class="mini">${s.note} · 조회 ${D.updated}</td>`;
+    $('src').appendChild(tr);
+  });
+  render();
+})();
+</script>
+</body>
+</html>
