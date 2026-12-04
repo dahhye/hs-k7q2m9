@@ -52,9 +52,9 @@ ul.notes{padding-left:18px;margin:0;color:var(--ink);font-size:14px}
 </head>
 <body>
 <div class="w">
-  <div class="eyebrow">k-beauty · skincare · makeup</div>
+  <div class="eyebrow">k-beauty · travel · cafe</div>
   <h1>Hashtag Shelf</h1>
-  <div class="sub">K뷰티 해시태그 모음 · 한국어 40% · English 35% · 日本語 25%</div>
+  <div class="sub">K뷰티 · 여행 · 카페 해시태그 모음 · 한국어 40% · English 35% · 日本語 25%</div>
   <div class="upd" id="upd"></div>
 
   <nav>
@@ -143,8 +143,9 @@ ul.notes{padding-left:18px;margin:0;color:var(--ink);font-size:14px}
     preview($('postPv'), set.post); preview($('commentPv'), set.comment);
     $('postHint').textContent = '본문용 5개 — 한국어 2 · 영어 2 · 일본어 1. 각 태그 아래에 뜻 표시, 복사는 해시태그만 한 줄로.';
     $('comHint').textContent = '첫 댓글용 22개 — 한국어 9 · 영어 8 · 일본어 5. 각 태그 아래에 뜻 표시, 복사는 해시태그만 한 줄로. 게시글 세트와 겹치지 않습니다.';
-    $('allLabel').textContent = catName[cat] + ' + 공통';
-    const rows = D.tags[lang].filter(t=>t.cats.includes(cat)||t.cats.includes('common')).sort((a,b)=>(b.n||0)-(a.n||0));
+    const cc = D.cats.find(c=>c[0]===cat), noCommon = !!(cc && cc[2] && cc[2].noCommon);
+    $('allLabel').textContent = catName[cat] + (noCommon ? '' : ' + 공통');
+    const rows = D.tags[lang].filter(t=>t.cats.includes(cat)||(!noCommon && t.cats.includes('common'))).sort((a,b)=>(b.n||0)-(a.n||0));
     $('all').innerHTML = '';
     rows.forEach(t=>{
       const tr = document.createElement('tr');
